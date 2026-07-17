@@ -1,1 +1,129 @@
-/* Custom overrides */
+/* ==========================
+   HERO V2
+========================== */
+
+.hero{
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    align-items:center;
+
+    gap:90px;
+
+    min-height:100vh;
+
+    padding:120px 9%;
+
+    background:#FBF8F5;
+
+}
+
+.hero-copy{
+
+    max-width:620px;
+
+}
+
+.hero .eyebrow{
+
+    font-size:.8rem;
+
+    letter-spacing:.35em;
+
+    color:#5A7488;
+
+    text-transform:uppercase;
+
+    margin-bottom:35px;
+
+}
+
+.hero h1{
+
+    font-size:clamp(4rem,7vw,7rem);
+
+    line-height:.95;
+
+    letter-spacing:-0.05em;
+
+    margin-bottom:40px;
+
+    font-weight:600;
+
+}
+
+.hero h1 span{
+
+    display:block;
+
+    color:#5A7488;
+
+}
+
+.hero-text{
+
+    font-size:1.25rem;
+
+    line-height:1.8;
+
+    max-width:520px;
+
+    color:#555;
+
+    margin-bottom:45px;
+
+}
+
+.hero-image{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+.hero-image img{
+
+    width:100%;
+
+    max-width:620px;
+
+    border-radius:30px;
+
+    object-fit:cover;
+
+    box-shadow:0 40px 80px rgba(0,0,0,.08);
+
+}
+
+.hero-buttons{
+
+    display:flex;
+
+    gap:20px;
+
+}
+
+.hero .button{
+
+    padding:18px 36px;
+
+    border-radius:100px;
+
+    background:#2F4351;
+
+    color:white;
+
+    font-size:1rem;
+
+}
+
+.hero .button:hover{
+
+    background:#5A7488;
+
+}
